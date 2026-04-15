@@ -1,0 +1,70 @@
+
+
+body{
+background: linear-gradient(135deg,#d6f0ff,#b3e5fc);
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.navbar{
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.navbar-brand{
+font-weight:700;
+letter-spacing:1px;
+}
+
+
+.hero{
+padding:80px 0 40px 0;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+font-weight:700;
+}
+
+.hero-divider{
+width:80px;
+height:4px;
+background:#66ccff;
+margin:15px auto;
+border-radius:5px;
+}
+
+.subtitle{
+color:#555;
+}
+
+
+.essay-box{
+background:white;
+border-radius:15px;
+padding:35px;
+box-shadow:0 10px 25px rgba(102,204,255,0.3);
+line-height:1.7;
+}
+
+
+.btn-home{
+background:#66ccff;
+border:none;
+padding:10px 20px;
+}
+
+.btn-home:hover{
+background:#3399ff;
+}
+
+
+footer{
+margin-top:80px;
+background:#66ccff;
+color:white;
+padding:25px;
+font-size:14px;
+letter-spacing:1px;
+}
+
